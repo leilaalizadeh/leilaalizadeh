@@ -65,12 +65,12 @@ Deep learning pipeline that segments aldosterone-producing nodules in adrenal wh
 
 | Repository | Description | Tech |
 |---|---|---|
-| [paper-rag](https://github.com/leilaalizadeh/paper-rag) | **RAG system built from scratch** answering questions about PDFs and slides with page-level citations; **GraphRAG** raised correct answers from 15/16 to **16/16**; 57 unit tests with CI | `Python` `ChromaDB` `pgvector` `Ollama` `Docker` `Streamlit` |
-| [Semantic_Search](https://github.com/leilaalizadeh/Semantic_Search) | Product search over **5,000 Amazon products** (keyword, embeddings, FAISS/HNSW, BM25, hybrid); hand-labeled eval set lifted **nDCG@10 from 0.56 to 0.73**; RAG precision **58% → 91%** | `PyTorch` `sentence-transformers` `FAISS` `FastAPI` |
-| [langchain-rag](https://github.com/leilaalizadeh/langchain-rag) | The same RAG system **rebuilt with LangChain** step by step, up to an agent with tools, measured against the from-scratch version | `Python` `LangChain` `RAG` `Agents` |
-| [Tenant-bias-LLM](https://github.com/leilaalizadeh/Tenant-bias-LLM) | **Bias audit of two open-weight LLMs** across 4,800 tenant-screening decisions, isolating gender, national background and income effects | `Python` `LLMs` `Prompt Engineering` `Statistics` |
+| [paper_rag](https://github.com/leilaalizadeh/paper-rag) | **RAG system built from scratch** answering questions about PDFs and slides with page-level citations; **GraphRAG** raised correct answers from 15/16 to **16/16**; 57 unit tests with CI | `Python` `ChromaDB` `pgvector` `Ollama` `Docker` `Streamlit` |
+| [semantic_search](https://github.com/leilaalizadeh/Semantic_Search) | Product search over **5,000 Amazon products** (keyword, embeddings, FAISS/HNSW, BM25, hybrid); hand-labeled eval set lifted **nDCG@10 from 0.56 to 0.73**; RAG precision **58% → 91%** | `PyTorch` `sentence-transformers` `FAISS` `FastAPI` |
+| [langchain_rag](https://github.com/leilaalizadeh/langchain-rag) | The same RAG system **rebuilt with LangChain** step by step, up to an agent with tools, measured against the from-scratch version | `Python` `LangChain` `RAG` `Agents` |
+| [tenant_bias_LLM](https://github.com/leilaalizadeh/Tenant-bias-LLM) | **Bias audit of two open-weight LLMs** across 4,800 tenant-screening decisions, isolating gender, national background and income effects | `Python` `LLMs` `Prompt Engineering` `Statistics` |
 | Glomeruli Segmentation | **YOLOv8x-seg** glomeruli segmentation in kidney WSIs (**0.993 mAP50**, 0.926 Dice) and unsupervised necrotization profiling with **DINOv2** embeddings | `YOLOv8` `DINOv2` `PyTorch` `HDBSCAN` |
-| [VPR](https://github.com/leilaalizadeh/VPR) | **Adaptive re-ranking for Visual Place Recognition**, triggering local refinement only on hard queries to cut compute | `Python` `Computer Vision` |
+| [Visual Place Recognition](https://github.com/leilaalizadeh/VPR) | **Adaptive re-ranking for Visual Place Recognition**, triggering local refinement only on hard queries to cut compute | `Python` `Computer Vision` |
 
 ---
 
