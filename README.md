@@ -70,7 +70,7 @@ Deep learning pipeline that segments aldosterone-producing nodules in adrenal wh
 | [langchain_rag](https://github.com/leilaalizadeh/langchain-rag) | The same RAG system **rebuilt with LangChain** step by step, up to an agent with tools, measured against the from-scratch version | `Python` `LangChain` `RAG` `Agents` |
 | [tenant_bias_LLM](https://github.com/leilaalizadeh/Tenant-bias-LLM) | **Bias audit of two open-weight LLMs** across 4,800 tenant-screening decisions, isolating gender, national background and income effects | `Python` `LLMs` `Prompt Engineering` `Statistics` |
 | Glomeruli Segmentation | **YOLOv8x-seg** glomeruli segmentation in kidney WSIs (**0.993 mAP50**, 0.926 Dice) and unsupervised necrotization profiling with **DINOv2** embeddings | `YOLOv8` `DINOv2` `PyTorch` `HDBSCAN` |
-| [Visual Place Recognition](https://github.com/leilaalizadeh/VPR) | **Adaptive re-ranking for Visual Place Recognition**, triggering local refinement only on hard queries to cut compute | `Python` `Computer Vision` |
+| [visual place recognition](https://github.com/leilaalizadeh/VPR) | **Adaptive re-ranking for Visual Place Recognition**, triggering local refinement only on hard queries to cut compute | `Python` `Computer Vision` |
 
 ---
 
