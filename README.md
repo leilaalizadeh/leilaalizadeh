@@ -1,16 +1,140 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**leilaalizadeh/leilaalizadeh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=32&duration=3500&pause=800&color=0969DA&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Leila+Alizadeh;Deep+Learning+%7C+Computer+Vision;Medical+Imaging+%7C+LLMs+%26+RAG" alt="Typing SVG" />
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<a href="https://github.com/leilaalizadeh"><img src="https://img.shields.io/badge/GitHub-leilaalizadeh-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="https://www.linkedin.com/in/leila-alizadeh-3b3b6996"><img src="https://img.shields.io/badge/LinkedIn-Leila_Alizadeh-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="./Leila_Alizadeh_CV.pdf"><img src="https://img.shields.io/badge/Download_CV-PDF-FF5722?style=for-the-badge" alt="CV" /></a>
+<a href="mailto:alizadehleila94@gmail.com"><img src="https://img.shields.io/badge/Email-alizadehleila94%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+
+---
+
+</div>
+
+## About Me
+
+Computer engineer with an **M.Sc. in Artificial Intelligence and Data Analytics** and **seven years of production software experience**.
+
+- 🎓 MSc in **Computer Engineering (AI & Data Analytics)** – Politecnico di Torino
+- 🔬 Focus on **deep learning for medical imaging**, computational pathology and whole-slide image analysis
+- 🧠 Building **retrieval and LLM systems** (RAG, GraphRAG, semantic search) measured on purpose-built evaluation sets
+- 🏗️ Background as a **full-stack developer** (C#, ASP.NET, Django) shipping systems for healthcare facilities
+- 📍 Based in **Turin, Italy**
+
+---
+
+## Education
+
+| Degree | Institution | Period | Notes |
+|---|---|---|---|
+| **MSc Computer Engineering – AI & Data Analytics** | Politecnico di Torino | 2023 – 2026 | Thesis: Semi-automated computation of HISTALDO-B2R from CYP11B2-stained whole-slide images |
+| **BSc Information Technology Engineering** | Azarbaijan Shahid Madani University | 2013 – 2017 | Capstone: AI-integrated pharmaceutical information platform |
+
+### 🔬 Master's Thesis
+
+Deep learning pipeline that segments aldosterone-producing nodules in adrenal whole-slide images and computes the **HISTALDO-B2R** ratio for primary aldosteronism, a measurement pathologists currently do by hand.
+
+- **U-Net** trained on pathologist annotations from **43 patients (182 slides)** with patient-level splits and 5-fold CV → **Dice 0.881**
+- Full slide-to-patient pipeline: tiling, Macenko normalisation, probability maps, nodule extraction, diameter measurement
+- Diameters within **−1.46 to +1.56 mm** of annotations (bias +0.055 mm), detecting **32 of 35 nodules**
+- In collaboration with **Molinette Hospital (Turin)**, supported by a **Fondazione CRT** research grant
+
+---
+
+## Experience
+
+**Full Stack Developer · Intellihoma**  
+*Sep 2019 – Sep 2023*
+
+- Built and deployed **Grammidor**, a multimedia translation platform for text, video and audio (Python, Django)
+- Developed **oPrema**, a preventive maintenance system for university and meteorological equipment (C#, ASP.NET MVC, AngularJS)
+
+**Full Stack Developer · Aftab-e-Shafa**  
+*Apr 2016 – Sep 2019*
+
+- Developed **iPrim**, an inspection management system for medical equipment across **ten healthcare facilities**
+- Built Windows applications (**SCMS**, **SPCMS**) in C# and .NET for polyclinics and medical offices
+
+---
+
+## Projects
+
+### AI, LLM & Computer Vision Projects
+
+| Repository | Description | Tech |
+|---|---|---|
+| [paper-rag](https://github.com/leilaalizadeh/paper-rag) | **RAG system built from scratch** answering questions about PDFs and slides with page-level citations; **GraphRAG** raised correct answers from 15/16 to **16/16**; 57 unit tests with CI | `Python` `ChromaDB` `pgvector` `Ollama` `Docker` `Streamlit` |
+| [Semantic_Search](https://github.com/leilaalizadeh/Semantic_Search) | Product search over **5,000 Amazon products** (keyword, embeddings, FAISS/HNSW, BM25, hybrid); hand-labeled eval set lifted **nDCG@10 from 0.56 to 0.73**; RAG precision **58% → 91%** | `PyTorch` `sentence-transformers` `FAISS` `FastAPI` |
+| [langchain-rag](https://github.com/leilaalizadeh/langchain-rag) | The same RAG system **rebuilt with LangChain** step by step, up to an agent with tools, measured against the from-scratch version | `Python` `LangChain` `RAG` `Agents` |
+| [Tenant-bias-LLM](https://github.com/leilaalizadeh/Tenant-bias-LLM) | **Bias audit of two open-weight LLMs** across 4,800 tenant-screening decisions, isolating gender, national background and income effects | `Python` `LLMs` `Prompt Engineering` `Statistics` |
+| Glomeruli Segmentation | **YOLOv8x-seg** glomeruli segmentation in kidney WSIs (**0.993 mAP50**, 0.926 Dice) and unsupervised necrotization profiling with **DINOv2** embeddings | `YOLOv8` `DINOv2` `PyTorch` `HDBSCAN` |
+| [VPR](https://github.com/leilaalizadeh/VPR) | **Adaptive re-ranking for Visual Place Recognition**, triggering local refinement only on hard queries to cut compute | `Python` `Computer Vision` |
+
+---
+
+## Tech Stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,pytorch,sklearn,opencv,cs,dotnet,postgres,fastapi,django,react,docker,git,github,githubactions,linux&perline=8" alt="Tech stack" />
+
+</div>
+
+| Domain | Technologies |
+|---|---|
+| **Programming** | Python, C#, SQL |
+| **Deep Learning & CV** | PyTorch, CNNs, U-Net, Vision Transformers, YOLOv8, DINOv2, Semantic & Instance Segmentation, Transfer Learning |
+| **LLMs & Retrieval** | RAG, GraphRAG, Knowledge Graphs, Embeddings, FAISS, HNSW, BM25, Hybrid Search, LangChain, Ollama, Anthropic / OpenAI / Gemini APIs |
+| **Data & Evaluation** | NumPy, Pandas, OpenCV, pgvector, ChromaDB, PCA, UMAP, K-Means, HDBSCAN, nDCG, MRR, Test Set Design |
+| **Medical Imaging** | Whole-Slide Images, TIAToolbox, scikit-image, Stain Normalisation |
+| **Web & Backend** | React, ASP.NET Core, ASP.NET MVC, Entity Framework, Django, FastAPI, Streamlit, REST APIs |
+| **Engineering Tools** | Git, GitHub Actions, Docker, pytest, SLURM (GPU training) |
+
+---
+
+## What I'm Working On
+
+- 🔬 Deep learning for **computational pathology**
+- 🧠 **LLM agents** and evaluation of retrieval systems
+- 🚀 Looking for **ML / Computer Vision roles and PhD positions**
+
+---
+
+## Languages
+
+| Language | Level |
+|---|---|
+| English | Fluent |
+| Persian | Native |
+| Turkish | Fluent |
+| Italian | A2 |
+
+---
+
+## GitHub Stats
+
+<div align="center">
+
+<img src="https://github-readme-stats-fast.vercel.app/api?username=leilaalizadeh&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="Leila Alizadeh's GitHub Stats" height="170" />
+<img src="https://streak-stats.demolab.com?user=leilaalizadeh&theme=tokyonight&hide_border=true" alt="Leila Alizadeh's GitHub Streak" height="170" />
+
+<img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=leilaalizadeh&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Leila Alizadeh's Top Languages" />
+
+</div>
+
+---
+
+## Contact
+
+<div align="center">
+
+<a href="mailto:alizadehleila94@gmail.com"><img src="https://img.shields.io/badge/Email-alizadehleila94%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://www.linkedin.com/in/leila-alizadeh-3b3b6996"><img src="https://img.shields.io/badge/LinkedIn-Leila_Alizadeh-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+
+<br/><br/>
+
+<img src="https://raw.githubusercontent.com/leilaalizadeh/leilaalizadeh/output/snake.svg" alt="Snake animation" />
+
+</div>
