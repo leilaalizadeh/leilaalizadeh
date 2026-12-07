@@ -133,8 +133,4 @@ Deep learning pipeline that segments aldosterone-producing nodules in adrenal wh
 <a href="mailto:alizadehleila94@gmail.com"><img src="https://img.shields.io/badge/Email-alizadehleila94%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 <a href="https://www.linkedin.com/in/leila-alizadeh-3b3b6996"><img src="https://img.shields.io/badge/LinkedIn-Leila_Alizadeh-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 
-<br/><br/>
-
-<img src="https://raw.githubusercontent.com/leilaalizadeh/leilaalizadeh/output/snake.svg" alt="Snake animation" />
-
 </div>
