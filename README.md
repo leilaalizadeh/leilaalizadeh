@@ -85,13 +85,11 @@ Developed a deep learning method that segments aldosterone-producing nodules in 
 
 | Domain | Technologies |
 |---|---|
-| **Programming** | Python, C#, SQL |
-| **Deep Learning & CV** | PyTorch, CNNs, U-Net, Vision Transformers, YOLOv8, DINOv2, Semantic & Instance Segmentation, Transfer Learning |
-| **LLMs & Retrieval** | RAG, GraphRAG, Knowledge Graphs, Embeddings, FAISS, HNSW, BM25, Hybrid Search, LangChain, Ollama, Anthropic / OpenAI / Gemini APIs |
-| **Data & Evaluation** | NumPy, Pandas, OpenCV, pgvector, ChromaDB, PCA, UMAP, K-Means, HDBSCAN, nDCG, MRR, Test Set Design |
-| **Medical Imaging** | Whole-Slide Images, TIAToolbox, scikit-image, Stain Normalisation |
-| **Web & Backend** | React, ASP.NET Core, ASP.NET MVC, Entity Framework, Django, FastAPI, Streamlit, REST APIs |
-| **Engineering Tools** | Git, GitHub Actions, Docker, pytest, SLURM (GPU training) |
+| **Languages** | Python, C#, SQL |
+| **LLMs & Retrieval** | RAG, GraphRAG, LangChain, LangGraph, AI agents and tool calling, knowledge graphs, embeddings, semantic search, FAISS, HNSW, BM25, hybrid search (RRF), fine-tuning, prompt engineering, LLM evaluation, Ollama, Anthropic / OpenAI APIs |
+| **Deep Learning & Vision** | PyTorch, Hugging Face, sentence-transformers, U-Net, YOLOv8, DINOv2, CNNs, semantic and instance segmentation, digital pathology (whole-slide images), Macenko stain normalization |
+| **Evaluation & Data** | Test set design, data labeling, inter-annotator agreement, nDCG, Dice / IoU / mAP, agreement analysis, clustering (K-Means, HDBSCAN), NumPy, Pandas, scikit-learn, OpenCV |
+| **Engineering** | Docker, PostgreSQL + pgvector, ChromaDB, FastAPI, Streamlit, pytest, Git, GitHub Actions (CI), SLURM / GPU training, ASP.NET Core, Entity Framework, Django, React |
 
 ---
 
