@@ -6,7 +6,7 @@
 
 <a href="https://github.com/leilaalizadeh"><img src="https://img.shields.io/badge/GitHub-leilaalizadeh-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 <a href="https://www.linkedin.com/in/leila-alizadeh-3b3b6996"><img src="https://img.shields.io/badge/LinkedIn-Leila_Alizadeh-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="./Leila_Alizadeh_CV.pdf"><img src="https://img.shields.io/badge/Download_CV-PDF-FF5722?style=for-the-badge" alt="CV" /></a>
+<a href="./Leila_Alizadeh_AI_ML_Resume.pdf"><img src="https://img.shields.io/badge/Download_CV-PDF-FF5722?style=for-the-badge" alt="CV" /></a>
 <a href="mailto:alizadehleila94@gmail.com"><img src="https://img.shields.io/badge/Email-alizadehleila94%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
 ---
