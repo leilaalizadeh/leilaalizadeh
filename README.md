@@ -68,10 +68,10 @@ Developed a deep learning method that segments aldosterone-producing nodules in 
 |---|---|---|
 | [paper_rag](https://github.com/leilaalizadeh/paper-rag) | **RAG system built from scratch** answering questions about PDFs and slides with page-level citations; **GraphRAG** raised correct answers from 15/16 to **16/16**; 57 unit tests with CI | `Python` `ChromaDB` `pgvector` `Ollama` `Docker` `Streamlit` |
 | [semantic_search](https://github.com/leilaalizadeh/Semantic_Search) | Product search over **5,000 Amazon products** (keyword, embeddings, FAISS/HNSW, BM25, hybrid); hand-labeled eval set lifted **nDCG@10 from 0.56 to 0.73**; RAG precision **58% → 91%** | `PyTorch` `sentence-transformers` `FAISS` `FastAPI` |
-| [langchain_rag](https://github.com/leilaalizadeh/langchain-rag) | The same RAG system **rebuilt with LangChain** step by step, up to an agent with tools, measured against the from-scratch version | `Python` `LangChain` `RAG` `Agents` |
+| [langchain_rag](https://github.com/leilaalizadeh/langchain-rag) | The same RAG system **rebuilt with LangChain** and measured the same way (LangChain top-1 retrieval 13/16 vs 12/16), then extended with a tool-calling **LangGraph agent** with memory and a guardrail that stopped made-up citations (refusals 2/4 → 4/4) | `Python` `LangChain` `LangGraph` `Ollama` |
 | [tenant_bias_LLM](https://github.com/leilaalizadeh/Tenant-bias-LLM) | **Bias audit of two open-weight LLMs** across 4,800 tenant-screening decisions, isolating gender, national background and income effects | `Python` `LLMs` `Prompt Engineering` `Statistics` |
 | Glomeruli Segmentation | **YOLOv8x-seg** glomeruli segmentation in kidney WSIs (**0.993 mAP50**, 0.926 Dice) and unsupervised necrotization profiling with **DINOv2** embeddings | `YOLOv8` `DINOv2` `PyTorch` `HDBSCAN` |
-| [visual place recognition](https://github.com/leilaalizadeh/VPR) | **Adaptive re-ranking for Visual Place Recognition**, triggering local refinement only on hard queries to cut compute | `Python` `Computer Vision` |
+| [visual place recognition](https://github.com/leilaalizadeh/VPR) | **Adaptive re-ranking for Visual Place Recognition**: benchmarked 4 models with 3 image matchers on 4 city datasets; re-ranking doubles accuracy for a weak model (NetVLAD Recall@1 27% → 54%) but can hurt a strong one. An adaptive trigger (inlier count plus descriptor margin) kept the accuracy of always re-ranking while cutting matching time by up to 38% for NetVLAD and 90–95% for MegaLoc | `PyTorch` `FAISS` `SuperGlue` `LoFTR` `LightGlue` |
 
 ---
 
