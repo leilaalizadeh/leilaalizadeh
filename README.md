@@ -34,12 +34,13 @@ Computer engineer with an **M.Sc. in Artificial Intelligence and Data Analytics*
 
 ### 🔬 Master's Thesis
 
-Deep learning pipeline that segments aldosterone-producing nodules in adrenal whole-slide images and computes the **HISTALDO-B2R** ratio for primary aldosteronism, a measurement pathologists currently do by hand.
+**"Semi-automated computation of HISTALDO-B2R from CYP11B2-stained whole-slide images"**, supervised by Prof. Francesco Ponzio and Prof. Santa Di Cataldo.
 
-- **U-Net** trained on pathologist annotations from **43 patients (182 slides)** with patient-level splits and 5-fold CV → **Dice 0.881**
-- Full slide-to-patient pipeline: tiling, Macenko normalisation, probability maps, nodule extraction, diameter measurement
-- Diameters within **−1.46 to +1.56 mm** of annotations (bias +0.055 mm), detecting **32 of 35 nodules**
-- In collaboration with **Molinette Hospital (Turin)**, supported by a **Fondazione CRT** research grant
+Developed a deep learning method that segments aldosterone-producing nodules in adrenal whole-slide images and computes the **HISTALDO-B2R** ratio, a marker of lesion dominance in primary aldosteronism that pathologists currently measure by hand.
+
+- Trained a **U-Net** on pathologist annotations from **43 patients (182 slides)** with patient-level splits: **pixel Dice 0.881** in five-fold cross-validation.
+- Built the slide-to-patient pipeline: tiling, Macenko normalisation, nodule extraction, diameter measurement and per-patient ratio. On **7 held-out patients** it detected **32 of 35 nodules**, with diameter bias +0.055 mm (95% limits **−1.46 to +1.56 mm**).
+- In collaboration with **Molinette Hospital (AOU Città della Salute e della Scienza di Torino)**, as part of a research project funded by **Fondazione CRT**.
 
 ---
 
